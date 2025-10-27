@@ -1,0 +1,11 @@
+# não versionar repositórios internos e artefatos locais
+.terraform/
+**/.terraform/
+.terraform/
+**/.terraform/
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+**/*.tfstate
+**/*.tfstate.backup

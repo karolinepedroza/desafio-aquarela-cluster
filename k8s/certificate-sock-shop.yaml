@@ -1,0 +1,13 @@
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: sock-shop-cert
+  namespace: sock-shop
+spec:
+  secretName: sock-shop-tls
+  issuerRef:
+    name: letsencrypt-production
+    kind: ClusterIssuer
+  commonName: desafio-aquarela.duckdns.org
+  dnsNames:
+  - desafio-aquarela.duckdns.org
